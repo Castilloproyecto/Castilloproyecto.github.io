@@ -1,0 +1,76 @@
+<html>
+<head>
+
+<title>Tablas rowspan y colspan</title>
+<style>
+  table{
+    border-collapse: collapse;
+    margin-bottom: 25px;
+  }
+  td{
+    border: 1px solid black;
+    padding: 12px;
+    text-align: center;
+    min-width: 60px;
+  }
+</style>
+</head>
+<body>
+
+<h3>1</h3>
+<table>
+  <tr>
+    <td>A</td>
+    <td>B</td>
+    <td>C</td>
+  </tr>
+  <tr>
+    <td>D</td>
+    <td>E</td>
+    <td>F</td>
+  </tr>
+</table>
+
+<h3>2</h3>
+<table>
+    <tr>
+      <td>Item 1</td>
+      <td rowspan="2">Item 2</td>
+      <td>Item 3</td>
+    </tr>
+    <tr>
+      <td>Item 4</td>
+      <td>Item 5</td>
+    </tr>
+  </table>
+
+<h3>3</h3>
+<table>
+  <tr>
+    <td rowspan="2">Item1</td>
+    <td>Item2</td>
+    <td>Item3</td>
+    <td>Item4</td>
+  </tr>
+  <tr>
+    <td>Item5</td>
+    <td>Item6</td>
+    <td>Item7</td>
+  </tr>
+</table>
+
+<h3>4</h3>
+<table>
+    <tr>
+      <td>Item 1</td>
+      <td colspan="2">Item 2</td>
+    </tr>
+    <tr>
+      <td>Item 3</td>
+      <td>Item 4</td>
+      <td>Item 5</td>
+    </tr>
+  </table>
+
+</body>
+</html>
